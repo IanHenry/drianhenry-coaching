@@ -64,6 +64,27 @@ Mid-career and senior scientists and data people weighing a change of role, sect
 :::
 :::
 
+::: {.block}
+## What that looks like in practice
+
+[Examples from the academia-to-industry work, with the people and employers left out.]{.section-intro}
+
+::: {.card-grid}
+::: {.card}
+### Aiming at the right level
+Most researchers apply two or three rungs below where their record places them, because their identity is technical and they fear being read as someone who only writes grants. We map the science and management ladders against each other and work out where you actually land.
+:::
+::: {.card}
+### Getting past the filters
+Applications stall for four quite different reasons: an automated knockout on a form, a post withdrawn for budget, an internal candidate, or the wrong level. They feel identical from outside. We work out which one you are hitting, and make sure you are not screening yourself out on a form.
+:::
+::: {.card}
+### Translating what you already have
+People do target-adjacent work for years without once calling it target discovery. Usually the gap is vocabulary rather than evidence. We go through your CV and real adverts side by side, and get a human reading your application rather than only a portal.
+:::
+:::
+:::
+
 ::: {.block .split}
 ::: {}
 ## Why me
