@@ -4,10 +4,11 @@ description: "One-to-one coaching for scientists and data professionals stepping
 author: "Dr Ian Henry"
 keywords: ["coaching for scientists", "leadership coaching", "career coaching", "data science leadership", "academia to industry", "career transition"]
 canonical: "https://coaching.drianhenry.co.uk/"
-og-title: "Leadership & Career Coaching for Scientists – Dr Ian Henry"
-og-description: "One-to-one coaching for scientists and data professionals stepping into leadership or changing direction."
-og-image: "images/hero-coaching.jpg"
-twitter-card: "summary_large_image"
+open-graph:
+  description: "One-to-one coaching for scientists and data professionals stepping into leadership or changing direction."
+twitter-card:
+  description: "One-to-one coaching for scientists and data professionals stepping into leadership or changing direction."
+image: "images/preview-card.jpg"
 ---
 
 ::: {.hero .hero-v2}

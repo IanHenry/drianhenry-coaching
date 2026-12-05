@@ -1,5 +1,7 @@
 ---
 title: "Contact – Coaching"
+description: "A free, confidential first call to talk about where you are, where you want to get to, and whether coaching with me is right for you."
+image: "images/preview-card.jpg"
 ---
 
 ::: {.hero}
