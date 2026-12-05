@@ -1,11 +1,5 @@
-@use "sass:color";
-
-// Primary & secondary colors
-$primary: #3e2723;   // Dark brown
-$secondary: #ff7043; // Warm accent
-
-// Background & text
-$bg-light: #fbe9e7;     // Warm light background
-$text-color: #3e2723;   // Dark brown text
-$heading-color: #2e1a16; // Strong heading color
-
+/* Signature colour for the coaching site. Brand colours and layout live in _base.css. */
+:root {
+  --accent: #7a3fd1;
+  --accent-soft: #f2ecfb;
+}
