@@ -1,5 +1,5 @@
 ---
-title: "Contact – Coaching – Dr Ian Henry"
+title: "Contact – Coaching"
 ---
 
 ::: {.hero}

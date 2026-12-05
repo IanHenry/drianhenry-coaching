@@ -1,5 +1,5 @@
 ---
-title: "Leadership & Career Coaching for Scientists – Dr Ian Henry"
+title: "Leadership & Career Coaching for Scientists"
 description: "One-to-one coaching for scientists and data professionals stepping into leadership, moving from academia to industry, or making their next career move."
 author: "Dr Ian Henry"
 keywords: ["coaching for scientists", "leadership coaching", "career coaching", "data science leadership", "academia to industry", "career transition"]
